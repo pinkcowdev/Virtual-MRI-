@@ -28,7 +28,7 @@ You should automatically be taken to the "Results/Analysis" tab.
 			  the Metrics Panel
 			  the SI Profile Panel, here you can choose the profile direction and line index and press the "Plot SI Profile" button. 
                               Then a new window with the graph will pop up named "SI Profile."
-                          the Acquisition Parameters Panel,
+              the Acquisition Parameters Panel,
 			  an "Open Images in Window" button,
 			      this button will open the three images (the phantoms and error map) in a new window for easy comparisons to new reconstructions.
 
